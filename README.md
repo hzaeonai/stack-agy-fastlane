@@ -21,7 +21,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-readme/hero-dark.svg">
-    <img width="960" src="assets/stack-readme/hero.svg" alt="stack-agy-fastlane 执行时间轴泳道对比：上半泳道为默认串行多回合与反复安全审查排队，下半泳道为白名单免审并发检索、一次读足与批量 Edits 收口">
+    <img width="960" src="assets/stack-readme/hero.svg" alt="极简快车道插图：左侧断续阻滞路径经中央闪电棱镜，收敛为右侧三条平滑高速流光轨道直达终点">
   </picture>
 </p>
 <!-- stack-readme:hero:end -->

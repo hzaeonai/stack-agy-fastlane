@@ -1,198 +1,82 @@
-<!-- stack-readme:custom-hero -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 404" role="img" aria-labelledby="title desc">
-  <title id="title">stack-agy-fastlane 时间轴泳道对比</title>
-  <desc id="desc">上半泳道展示默认串行多回合与安全审查阻塞时间线，下半泳道展示启用 stack-agy-fastlane 后的白名单免审并发与批量编辑快车道，直观节省等待时间与 Token。</desc>
-  <defs>
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="100%" stop-color="#EFF4FF"/>
-    </linearGradient>
-    <linearGradient id="fast-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="52%" stop-color="#4F46E5"/>
-      <stop offset="100%" stop-color="#059669"/>
-    </linearGradient>
-    <linearGradient id="beam-grad" x1="0%" y1="50%" x2="100%" y2="50%">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="60%" stop-color="#4F46E5"/>
-      <stop offset="100%" stop-color="#059669"/>
-    </linearGradient>
-    <radialGradient id="aurora-1" cx="78%" cy="76%" r="48%">
-      <stop offset="0%" stop-color="#059669" stop-opacity="0.18"/>
-      <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aurora-2" cx="18%" cy="72%" r="42%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="slow-tint" cx="80%" cy="28%" r="36%">
-      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1" fill="#CBD5E1" opacity="0.55"/>
-    </pattern>
-    <filter id="card-shadow" x="-8%" y="-12%" width="116%" height="132%">
-      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1E3A8A" flood-opacity="0.10"/>
-    </filter>
-    <filter id="glow-dot" x="-80%" y="-80%" width="260%" height="260%">
-      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#059669" flood-opacity="0.85"/>
-    </filter>
-    <clipPath id="outer-clip">
-      <rect x="1" y="1" width="958" height="402" rx="15"/>
-    </clipPath>
-  </defs>
-
-  <!-- Outer Frame & Atmosphere -->
-  <rect x="0.5" y="0.5" width="959" height="403" rx="16" fill="url(#bg-grad)" stroke="#D6E0F0"/>
-  <g clip-path="url(#outer-clip)">
-    <rect x="1" y="1" width="958" height="402" fill="url(#dot-grid)"/>
-    <rect x="1" y="1" width="958" height="402" fill="url(#slow-tint)"/>
-    <rect x="1" y="1" width="958" height="402" fill="url(#aurora-2)"/>
-    <rect x="1" y="1" width="958" height="402" fill="url(#aurora-1)"/>
-
-    <!-- Subtle Vertical Timeline Rulers -->
-    <g stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 6" opacity="0.7">
-      <line x1="210" y1="68" x2="210" y2="386"/>
-      <line x1="395" y1="68" x2="395" y2="386"/>
-      <line x1="580" y1="68" x2="580" y2="386"/>
-      <line x1="765" y1="68" x2="765" y2="386"/>
-    </g>
-
-    <!-- Header Bar -->
-    <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif">
-      <rect x="28" y="20" width="32" height="32" rx="9" fill="url(#fast-stroke)"/>
-      <path d="M46.5 26L38 37.5h6L41.5 46L50 34.5h-6L46.5 26Z" fill="#FFFFFF"/>
-      <text x="72" y="35" font-size="17" font-weight="800" fill="#0F172A" letter-spacing="-0.2">stack-agy-fastlane</text>
-      <text x="72" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#475569">EXECUTION TIMELINE · SERIAL QUEUE VS FASTLANE</text>
-
-      <!-- Top-Right Telemetry Pills -->
-      <rect x="598" y="22" width="114" height="28" rx="14" fill="#FFFFFF" stroke="#DCE5F2"/>
-      <text x="655" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#334155">~545 tokens</text>
-
-      <rect x="722" y="22" width="94" height="28" rx="14" fill="#FFFFFF" stroke="#DCE5F2"/>
-      <text x="769" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">0 进程常驻</text>
-
-      <rect x="826" y="22" width="106" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0"/>
-      <circle cx="842" cy="36" r="3.5" fill="#059669" filter="url(#glow-dot)"/>
-      <text x="886" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">免审并发</text>
-    </g>
-
-    <!-- ==================== LANE 1: DEFAULT SERIAL PATH ==================== -->
-    <g filter="url(#card-shadow)" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif">
-      <rect x="28" y="72" width="904" height="106" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4"/>
-      <rect x="28" y="90" width="3.5" height="70" rx="1.75" fill="#F43F5E" opacity="0.8"/>
-
-      <!-- Lane 1 Label -->
-      <rect x="46" y="86" width="76" height="22" rx="11" fill="#FFE4E6"/>
-      <text x="84" y="101" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="800" fill="#BE123C">DEFAULT</text>
-      <text x="132" y="101" font-size="13.5" font-weight="700" fill="#475569">默认串行路径 · 多回合往返 + 反复安全审查排队</text>
-      <text x="912" y="101" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#BE123C">4+ Turns · 3x Review</text>
-
-      <!-- Timeline Track Line -->
-      <line x1="56" y1="143" x2="900" y2="143" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="4 4"/>
-
-      <!-- Step 1: Non-whitelist search -->
-      <rect x="46" y="122" width="128" height="42" rx="9" fill="#F8FAFC" stroke="#CBD5E1"/>
-      <text x="58" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">TURN 1</text>
-      <text x="58" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#334155">rg / grep | ...</text>
-
-      <!-- Lock 1 -->
-      <rect x="184" y="126" width="66" height="34" rx="8" fill="#FFF1F2" stroke="#FECDD3"/>
-      <text x="217" y="147" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#BE123C">审 +2s</text>
-
-      <!-- Step 2: Partial read -->
-      <rect x="260" y="122" width="136" height="42" rx="9" fill="#F8FAFC" stroke="#CBD5E1"/>
-      <text x="272" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">TURN 2  (+10s)</text>
-      <text x="272" y="155" font-size="12" font-weight="600" fill="#334155">补读 30 行 / 重读</text>
-
-      <!-- Step 3: Edit 1 -->
-      <rect x="408" y="122" width="116" height="42" rx="9" fill="#F8FAFC" stroke="#CBD5E1"/>
-      <text x="420" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">TURN 3  (+10s)</text>
-      <text x="420" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#334155">edit_file #1</text>
-
-      <!-- Lock 2 -->
-      <rect x="534" y="126" width="66" height="34" rx="8" fill="#FFF1F2" stroke="#FECDD3"/>
-      <text x="567" y="147" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#BE123C">审 +2s</text>
-
-      <!-- Step 4: Edit 2 -->
-      <rect x="610" y="122" width="116" height="42" rx="9" fill="#F8FAFC" stroke="#CBD5E1"/>
-      <text x="622" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">TURN 4  (+10s)</text>
-      <text x="622" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#334155">edit_file #2</text>
-
-      <!-- Lock 3 -->
-      <rect x="736" y="126" width="66" height="34" rx="8" fill="#FFF1F2" stroke="#FECDD3"/>
-      <text x="769" y="147" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#BE123C">审 +2s</text>
-
-      <!-- End slow -->
-      <rect x="812" y="126" width="102" height="34" rx="8" fill="#FFE4E6"/>
-      <text x="863" y="147" text-anchor="middle" font-size="12" font-weight="700" fill="#BE123C">继续排队…</text>
-    </g>
-
-    <!-- ==================== LANE 2: FASTLANE PARALLEL HIGHWAY ==================== -->
-    <g filter="url(#card-shadow)" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif">
-      <rect x="28" y="196" width="904" height="186" rx="16" fill="#FFFFFF" stroke="url(#fast-stroke)" stroke-width="2.2"/>
-      <!-- Top Specular Highlight -->
-      <line x1="56" y1="197.2" x2="904" y2="197.2" stroke="url(#fast-stroke)" stroke-width="2.6" stroke-linecap="round" opacity="0.95"/>
-
-      <!-- Lane 2 Label -->
-      <rect x="46" y="212" width="90" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
-      <circle cx="60" cy="224" r="3.5" fill="#059669" filter="url(#glow-dot)"/>
-      <text x="98" y="228" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="800" fill="#047857">FASTLANE</text>
-      <text x="148" y="229" font-size="14.5" font-weight="750" fill="#0F172A">白名单免审并发 + 一次读足 + 批量 Edits 收口</text>
-      <text x="912" y="229" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#059669">1–2 Turns · Min Review</text>
-
-      <!-- Parallel Flow Connectors (Fan-out -> Merge -> Finish) -->
-      <g fill="none" stroke="url(#beam-grad)" stroke-width="2.4" stroke-linecap="round">
-        <path d="M276 266 C306 266, 306 306, 336 306"/>
-        <path d="M276 306 H336"/>
-        <path d="M276 346 C306 346, 306 306, 336 306"/>
-      </g>
-      <line x1="562" y1="306" x2="606" y2="306" stroke="#059669" stroke-width="2.6" stroke-linecap="round"/>
-      <polygon points="334,301 344,306 334,311" fill="#4F46E5"/>
-      <polygon points="604,301 614,306 604,311" fill="#059669"/>
-
-      <!-- Column 1: Parallel Whitelist Reads (3 stacked tracks) -->
-      <rect x="46" y="250" width="230" height="32" rx="8" fill="#F0F7FF" stroke="#BFDBFE"/>
-      <circle cx="62" cy="266" r="4" fill="#0284C7"/>
-      <text x="74" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">git grep -n</text>
-      <text x="264" y="270" text-anchor="end" font-size="11" font-weight="700" fill="#0284C7">0s 免审</text>
-
-      <rect x="46" y="290" width="230" height="32" rx="8" fill="#F0F7FF" stroke="#BFDBFE"/>
-      <circle cx="62" cy="306" r="4" fill="#4F46E5"/>
-      <text x="74" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">git ls-files</text>
-      <text x="264" y="310" text-anchor="end" font-size="11" font-weight="700" fill="#4F46E5">同轮并行</text>
-
-      <rect x="46" y="330" width="230" height="32" rx="8" fill="#F0F7FF" stroke="#BFDBFE"/>
-      <circle cx="62" cy="346" r="4" fill="#059669"/>
-      <text x="74" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">read_file 150–250L</text>
-      <text x="264" y="350" text-anchor="end" font-size="11" font-weight="700" fill="#059669">不重读</text>
-
-      <!-- Column 2: Batched Edit + Single Verify Chain -->
-      <rect x="344" y="254" width="218" height="104" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
-      <text x="360" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="800" fill="#059669">BATCH COMMIT &amp; VERIFY</text>
-      <rect x="360" y="286" width="186" height="26" rx="6" fill="#FFFFFF" stroke="#A7F3D0"/>
-      <text x="370" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">edit_file Edits[] 合并</text>
-      <rect x="360" y="320" width="186" height="26" rx="6" fill="#FFFFFF" stroke="#A7F3D0"/>
-      <text x="370" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">build &amp;&amp; test 单链收口</text>
-
-      <!-- Column 3: Saved Time & Token Zone -->
-      <rect x="614" y="254" width="300" height="104" rx="12" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.4" stroke-dasharray="6 5"/>
-      <circle cx="642" cy="286" r="13" fill="url(#fast-stroke)"/>
-      <path d="M636.5 286.5l3.6 3.6 7-7.4" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="666" y="284" font-size="15.5" font-weight="800" fill="#0F172A">提前交付 · 省下多余等待</text>
-      <text x="666" y="302" font-size="12" font-weight="600" fill="#0369A1">绕开重复审查 · 压低上下文 Token</text>
-
-      <!-- Mini metric pills inside saved zone -->
-      <rect x="630" y="318" width="84" height="24" rx="6" fill="#FFFFFF" stroke="#BAE6FD"/>
-      <text x="672" y="334" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">先看后改</text>
-
-      <rect x="722" y="318" width="84" height="24" rx="6" fill="#FFFFFF" stroke="#BAE6FD"/>
-      <text x="764" y="334" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">改动必验</text>
-
-      <rect x="814" y="318" width="84" height="24" rx="6" fill="#FFFFFF" stroke="#BAE6FD"/>
-      <text x="856" y="334" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">精炼输出</text>
-    </g>
-  </g>
+<!-- stack-readme:generated -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" role="img" aria-labelledby="title description">
+<title id="title">Fastlane acceleration</title><desc id="description">Fragmented slow paths pass through a focal prism and converge into sleek parallel highway beams.</desc>
+<rect x=".5" y=".5" width="959" height="279" rx="14" fill="#F4F7FB" stroke="#C3CEE1"/><defs><clipPath id="frame"><rect x="1" y="1" width="958" height="278" rx="13"/></clipPath></defs><g clip-path="url(#frame)" aria-hidden="true">
+<defs>
+  <linearGradient id="acc-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#F8FAFC"/>
+    <stop offset="100%" stop-color="#EEF3FF"/>
+  </linearGradient>
+  <linearGradient id="acc-beam" gradientUnits="userSpaceOnUse" x1="424" y1="140" x2="862" y2="140">
+    <stop offset="0%" stop-color="#0284C7"/>
+    <stop offset="52%" stop-color="#4F46E5"/>
+    <stop offset="100%" stop-color="#10B981"/>
+  </linearGradient>
+  <linearGradient id="acc-beam-soft" gradientUnits="userSpaceOnUse" x1="500" y1="140" x2="834" y2="140">
+    <stop offset="0%" stop-color="#0284C7" stop-opacity="0.28"/>
+    <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.78"/>
+    <stop offset="100%" stop-color="#10B981" stop-opacity="0.95"/>
+  </linearGradient>
+  <linearGradient id="acc-slow" gradientUnits="userSpaceOnUse" x1="72" y1="140" x2="420" y2="140">
+    <stop offset="0%" stop-color="#94A3B8" stop-opacity="0.24"/>
+    <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.78"/>
+  </linearGradient>
+  <radialGradient id="acc-glow-c" cx="50%" cy="50%" r="34%">
+    <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.22"/>
+    <stop offset="55%" stop-color="#0284C7" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="acc-glow-e" cx="84%" cy="50%" r="26%">
+    <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="acc-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="12" cy="12" r="1" fill="#CBD5E1" opacity="0.5"/>
+  </pattern>
+  <filter id="acc-glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="8" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="acc-shadow" x="-25%" y="-25%" width="150%" height="150%">
+    <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#4F46E5" flood-opacity="0.28"/>
+  </filter>
+</defs>
+<rect x="1" y="1" width="958" height="278" rx="13" fill="url(#acc-bg)"/>
+<rect x="1" y="1" width="958" height="278" fill="url(#acc-dots)"/>
+<rect x="1" y="1" width="958" height="278" fill="url(#acc-glow-c)"/>
+<rect x="1" y="1" width="958" height="278" fill="url(#acc-glow-e)"/>
+<line x1="60" y1="140" x2="900" y2="140" stroke="#E2E8F0" stroke-width="1"/>
+<g fill="none" stroke="url(#acc-slow)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8">
+  <path d="M84 74 H176 L210 104 H308 L354 128 H420"/>
+  <path d="M72 140 H148 L174 118 H266 L296 156 H376 L418 140"/>
+  <path d="M92 206 H196 L228 178 H326 L364 152 H420"/>
+</g>
+<g>
+  <circle cx="176" cy="74" r="7" fill="#FFE4E6" stroke="#E11D48" stroke-width="1.6"/>
+  <circle cx="176" cy="74" r="2.2" fill="#E11D48"/>
+  <circle cx="266" cy="118" r="7" fill="#FFE4E6" stroke="#E11D48" stroke-width="1.6"/>
+  <circle cx="266" cy="118" r="2.2" fill="#E11D48"/>
+  <circle cx="308" cy="104" r="5" fill="#EEF3FF" stroke="#94A3B8" stroke-width="1.6"/>
+  <circle cx="228" cy="178" r="7" fill="#FFE4E6" stroke="#E11D48" stroke-width="1.6"/>
+  <circle cx="228" cy="178" r="2.2" fill="#E11D48"/>
+  <circle cx="326" cy="178" r="5" fill="#EEF3FF" stroke="#94A3B8" stroke-width="1.6"/>
+</g>
+<g fill="none" stroke-linecap="round">
+  <path d="M510 140 H822" stroke="url(#acc-beam)" stroke-width="10" opacity="0.22" filter="url(#acc-glow)"/>
+  <path d="M500 124 C548 124, 560 96, 616 96 H772 C800 96, 810 124, 834 134" stroke="url(#acc-beam-soft)" stroke-width="2.6"/>
+  <path d="M504 140 H828" stroke="url(#acc-beam)" stroke-width="4.5"/>
+  <path d="M500 156 C548 156, 560 184, 616 184 H772 C800 184, 810 156, 834 146" stroke="url(#acc-beam-soft)" stroke-width="2.6"/>
+  <line x1="628" y1="84" x2="676" y2="84" stroke="#0284C7" stroke-width="1.5" opacity="0.55"/>
+  <line x1="686" y1="196" x2="742" y2="196" stroke="#10B981" stroke-width="1.5" opacity="0.55"/>
+</g>
+<g filter="url(#acc-shadow)">
+  <circle cx="464" cy="140" r="52" fill="none" stroke="url(#acc-beam)" stroke-width="1.2" opacity="0.35" stroke-dasharray="4 6"/>
+  <rect x="424" y="100" width="80" height="80" rx="22" fill="#FFFFFF" stroke="url(#acc-beam)" stroke-width="2.4"/>
+  <path d="M470 116 L447 144 H463 L457 164 L481 136 H465 L470 116 Z" fill="url(#acc-beam)"/>
+</g>
+<g>
+  <circle cx="848" cy="140" r="24" fill="#10B981" opacity="0.16"/>
+  <circle cx="848" cy="140" r="14" fill="url(#acc-beam)" filter="url(#acc-shadow)"/>
+  <path d="M842.5 140.2 L846.2 143.8 L853.8 136.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
 </svg>
