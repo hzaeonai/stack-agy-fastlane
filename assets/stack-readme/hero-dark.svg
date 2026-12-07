@@ -1,47 +1,103 @@
 <!-- stack-readme:generated -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 366" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 386" role="img" aria-labelledby="title description">
 <title id="title">Before and after comparison</title><desc id="description">默认习惯（慢回合 / 频审查） → 启用 stack-agy-fastlane 后</desc>
-<rect x=".5" y=".5" width="959" height="365" rx="14" fill="#111827" stroke="#475674"/><defs><clipPath id="frame"><rect x="1" y="1" width="958" height="364" rx="13"/></clipPath></defs><g clip-path="url(#frame)" aria-hidden="true"><rect x="38" y="28" width="398" height="310" rx="14" fill="#1B2539" stroke="#475674" stroke-width="1.5"/>
-<rect x="58" y="46" width="66" height="24" rx="12" fill="#3B1D24"/>
-<text x="91" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#FCA5A5">BEFORE</text>
-<text x="136" y="64" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18.5" font-weight="750" fill="#E9EFFF">默认习惯（慢回合 / 频审查）</text>
-<path d="M58 82h358" stroke="#475674" stroke-width="1"/>
-<rect x="58" y="92" width="358" height="46" rx="9" fill="#1E2230"/>
-<circle cx="77" cy="115" r="9.5" fill="#3B1D24"/>
-<path d="M73.8 111.8l6.4 6.4m0-6.4l-6.4 6.4" fill="none" stroke="#FCA5A5" stroke-width="2" stroke-linecap="round"/>
-<text x="96" y="120.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="600" fill="#AFBED8">串行搜索、拼接命令（+2s 审查）</text>
-<rect x="58" y="150" width="358" height="46" rx="9" fill="#1E2230"/>
-<circle cx="77" cy="173" r="9.5" fill="#3B1D24"/>
-<path d="M73.8 169.8l6.4 6.4m0-6.4l-6.4 6.4" fill="none" stroke="#FCA5A5" stroke-width="2" stroke-linecap="round"/>
-<text x="96" y="178.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="600" fill="#AFBED8">逐段补读、重复读取（高 Token）</text>
-<rect x="58" y="208" width="358" height="46" rx="9" fill="#1E2230"/>
-<circle cx="77" cy="231" r="9.5" fill="#3B1D24"/>
-<path d="M73.8 227.8l6.4 6.4m0-6.4l-6.4 6.4" fill="none" stroke="#FCA5A5" stroke-width="2" stroke-linecap="round"/>
-<text x="96" y="236.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="600" fill="#AFBED8">同文件分多次 edit_file 排队</text>
-<rect x="58" y="266" width="358" height="46" rx="9" fill="#1E2230"/>
-<circle cx="77" cy="289" r="9.5" fill="#3B1D24"/>
-<path d="M73.8 285.8l6.4 6.4m0-6.4l-6.4 6.4" fill="none" stroke="#FCA5A5" stroke-width="2" stroke-linecap="round"/>
-<text x="96" y="294.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="600" fill="#AFBED8">盲猜签名或跳过验证易跑偏</text>
-<rect x="524" y="28" width="398" height="310" rx="14" fill="#1B2539" stroke="#9CAEFF" stroke-width="2"/>
-<rect x="544" y="46" width="66" height="24" rx="12" fill="#153226"/>
-<text x="577" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#86EFAC">AFTER</text>
-<text x="622" y="64" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18.5" font-weight="750" fill="#E9EFFF">启用 stack-agy-fastlane 后</text>
-<path d="M544 82h358" stroke="#475674" stroke-width="1"/>
-<rect x="544" y="92" width="358" height="46" rx="9" fill="#18283B"/>
-<circle cx="563" cy="115" r="9.5" fill="#153226"/>
-<path d="M559 115.5l2.8 2.8 5.2-5.6" fill="none" stroke="#86EFAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="582" y="120.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="600" fill="#E9EFFF">免审单命令同轮并行检索</text>
-<rect x="544" y="150" width="358" height="46" rx="9" fill="#18283B"/>
-<circle cx="563" cy="173" r="9.5" fill="#153226"/>
-<path d="M559 173.5l2.8 2.8 5.2-5.6" fill="none" stroke="#86EFAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="582" y="178.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="600" fill="#E9EFFF">一次读足 150–250 行、禁止重读</text>
-<rect x="544" y="208" width="358" height="46" rx="9" fill="#18283B"/>
-<circle cx="563" cy="231" r="9.5" fill="#153226"/>
-<path d="M559 231.5l2.8 2.8 5.2-5.6" fill="none" stroke="#86EFAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="582" y="236.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="600" fill="#E9EFFF">单次 edit_file Edits 批量合并</text>
-<rect x="544" y="266" width="358" height="46" rx="9" fill="#18283B"/>
-<circle cx="563" cy="289" r="9.5" fill="#153226"/>
-<path d="M559 289.5l2.8 2.8 5.2-5.6" fill="none" stroke="#86EFAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="582" y="294.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="600" fill="#E9EFFF">~545 tokens 常驻 + 最小验证收口</text>
-<circle cx="480" cy="183" r="22" fill="#9CAEFF"/><path d="M471 183h18m-6-6 6 6-6 6" fill="none" stroke="#1B2539" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x=".5" y=".5" width="959" height="385" rx="14" fill="#111827" stroke="#475674"/><defs><clipPath id="frame"><rect x="1" y="1" width="958" height="384" rx="13"/></clipPath></defs><g clip-path="url(#frame)" aria-hidden="true">
+<defs>
+  <linearGradient id="cmp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#070B14"/>
+    <stop offset="100%" stop-color="#0F172A"/>
+  </linearGradient>
+  <linearGradient id="cmp-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#38BDF8"/>
+    <stop offset="52%" stop-color="#818CF8"/>
+    <stop offset="100%" stop-color="#34D399"/>
+  </linearGradient>
+  <linearGradient id="cmp-beam" x1="0%" y1="50%" x2="100%" y2="50%">
+    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.1"/>
+    <stop offset="50%" stop-color="#818CF8" stop-opacity="0.95"/>
+    <stop offset="100%" stop-color="#34D399" stop-opacity="0.95"/>
+  </linearGradient>
+  <radialGradient id="cmp-glow-r" cx="76%" cy="46%" r="44%">
+    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
+    <stop offset="55%" stop-color="#818CF8" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="cmp-glow-l" cx="22%" cy="52%" r="36%">
+    <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.09"/>
+    <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="cmp-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="11" cy="11" r="1.05" fill="#334155" opacity="0.55"/>
+  </pattern>
+  <filter id="cmp-shadow" x="-12%" y="-12%" width="124%" height="132%">
+    <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.52"/>
+  </filter>
+  <filter id="cmp-orb" x="-40%" y="-40%" width="180%" height="180%">
+    <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#818CF8" flood-opacity="0.45"/>
+  </filter>
+</defs>
+
+<rect x="1" y="1" width="958" height="384" rx="13" fill="url(#cmp-bg)"/>
+<rect x="1" y="1" width="958" height="384" rx="13" fill="url(#cmp-dots)"/>
+<rect x="1" y="1" width="958" height="384" rx="13" fill="url(#cmp-glow-l)"/>
+<rect x="1" y="1" width="958" height="384" rx="13" fill="url(#cmp-glow-r)"/>
+<g filter="url(#cmp-shadow)">
+<rect x="34" y="34" width="394" height="318" rx="16" fill="#111827" stroke="#263248" stroke-width="1.5"/>
+<rect x="34" y="52" width="3.5" height="32" rx="1.75" fill="#F43F5E" opacity="0.85"/>
+<rect x="54" y="54" width="66" height="24" rx="12" fill="#3B1520"/>
+<text x="87" y="70" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#FDA4AF">BEFORE</text>
+<text x="132" y="72" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#CBD5E1">默认习惯（慢回合 / 频审查）</text>
+<path d="M54 92h354" stroke="#1F2937" stroke-width="1"/>
+<rect x="54" y="106" width="354" height="46" rx="10" fill="#161F31" stroke="#222E44" stroke-width="1"/>
+<circle cx="73" cy="129" r="9.5" fill="#3B1520"/>
+<path d="M69.8 125.8l6.4 6.4m0-6.4l-6.4 6.4" fill="none" stroke="#FDA4AF" stroke-width="2" stroke-linecap="round"/>
+<text x="92" y="134.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="550" fill="#94A3B8">串行搜索、拼接命令（+2s 审查）</text>
+<rect x="54" y="164" width="354" height="46" rx="10" fill="#161F31" stroke="#222E44" stroke-width="1"/>
+<circle cx="73" cy="187" r="9.5" fill="#3B1520"/>
+<path d="M69.8 183.8l6.4 6.4m0-6.4l-6.4 6.4" fill="none" stroke="#FDA4AF" stroke-width="2" stroke-linecap="round"/>
+<text x="92" y="192.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="550" fill="#94A3B8">逐段补读、重复读取（高 Token）</text>
+<rect x="54" y="222" width="354" height="46" rx="10" fill="#161F31" stroke="#222E44" stroke-width="1"/>
+<circle cx="73" cy="245" r="9.5" fill="#3B1520"/>
+<path d="M69.8 241.8l6.4 6.4m0-6.4l-6.4 6.4" fill="none" stroke="#FDA4AF" stroke-width="2" stroke-linecap="round"/>
+<text x="92" y="250.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="550" fill="#94A3B8">同文件分多次 edit_file 排队</text>
+<rect x="54" y="280" width="354" height="46" rx="10" fill="#161F31" stroke="#222E44" stroke-width="1"/>
+<circle cx="73" cy="303" r="9.5" fill="#3B1520"/>
+<path d="M69.8 299.8l6.4 6.4m0-6.4l-6.4 6.4" fill="none" stroke="#FDA4AF" stroke-width="2" stroke-linecap="round"/>
+<text x="92" y="308.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="550" fill="#94A3B8">盲猜签名或跳过验证易跑偏</text>
+</g>
+<g filter="url(#cmp-shadow)">
+<rect x="532" y="34" width="394" height="318" rx="16" fill="#0E1729" stroke="url(#cmp-accent)" stroke-width="2.2"/>
+<path d="M560 35.2h338" stroke="url(#cmp-accent)" stroke-width="2.6" stroke-linecap="round" opacity="0.9"/>
+<rect x="552" y="54" width="72" height="24" rx="12" fill="#0D3326"/>
+<circle cx="565" cy="66" r="3.5" fill="#34D399"/>
+<text x="594" y="70" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.6" fill="#6EE7B7">AFTER</text>
+<text x="636" y="72" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18.5" font-weight="750" fill="#FFFFFF">启用 stack-agy-fastlane…</text>
+<path d="M552 92h354" stroke="#1E3354" stroke-width="1"/>
+<rect x="552" y="106" width="354" height="46" rx="10" fill="#13213A" stroke="#233A5E" stroke-width="1"/>
+<circle cx="571" cy="129" r="9.5" fill="#0D3326"/>
+<path d="M567 129.5l2.8 2.8 5.2-5.6" fill="none" stroke="#6EE7B7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590" y="134.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="650" fill="#F1F5F9">免审单命令同轮并行检索</text>
+<rect x="552" y="164" width="354" height="46" rx="10" fill="#13213A" stroke="#233A5E" stroke-width="1"/>
+<circle cx="571" cy="187" r="9.5" fill="#0D3326"/>
+<path d="M567 187.5l2.8 2.8 5.2-5.6" fill="none" stroke="#6EE7B7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590" y="192.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="650" fill="#F1F5F9">一次读足 150–250 行、禁止重读</text>
+<rect x="552" y="222" width="354" height="46" rx="10" fill="#13213A" stroke="#233A5E" stroke-width="1"/>
+<circle cx="571" cy="245" r="9.5" fill="#0D3326"/>
+<path d="M567 245.5l2.8 2.8 5.2-5.6" fill="none" stroke="#6EE7B7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590" y="250.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="650" fill="#F1F5F9">单次 edit_file Edits 批量合并</text>
+<rect x="552" y="280" width="354" height="46" rx="10" fill="#13213A" stroke="#233A5E" stroke-width="1"/>
+<circle cx="571" cy="303" r="9.5" fill="#0D3326"/>
+<path d="M567 303.5l2.8 2.8 5.2-5.6" fill="none" stroke="#6EE7B7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590" y="308.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="650" fill="#F1F5F9">~545 tokens 常驻 + 最小验证收口</text>
+</g>
+
+<path d="M432 177H522" stroke="url(#cmp-beam)" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.55"/>
+<path d="M432 193H524" stroke="url(#cmp-beam)" stroke-width="3" stroke-linecap="round"/>
+<path d="M432 209H522" stroke="url(#cmp-beam)" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.55"/>
+<g filter="url(#cmp-orb)">
+  <circle cx="480" cy="193" r="24" fill="url(#cmp-accent)"/>
+  <circle cx="480" cy="193" r="20.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.2"/>
+  <path d="M470 193h19m-6.5-6.5L489.5 193l-6.5 6.5" fill="none"
+        stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
 </svg>

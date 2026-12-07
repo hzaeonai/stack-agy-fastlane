@@ -41,13 +41,6 @@
 
 ## 快速开始
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-readme/quick-start-dark.svg">
-    <img width="916" src="assets/stack-readme/quick-start.svg" alt="挂载插件 | 执行 ./install.sh 建立软链接 → 自动热加载 | 无需重启，下一回合即生效 → 正常发起任务 | 自动走免审并发与批量编辑">
-  </picture>
-</p>
-
 ### 让 Agent 安装（推荐）
 
 把下面这段话发给你的 Agent。
