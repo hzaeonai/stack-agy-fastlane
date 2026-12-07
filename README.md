@@ -20,7 +20,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-readme/hero-dark.svg">
-    <img width="960" src="assets/stack-readme/hero.svg" alt="将 Antigravity 中零散串行的文件读写与审查排队转换为免审并发检索与批量编辑的对比示意图">
+    <img width="960" src="assets/stack-readme/hero.svg" alt="左右对比：默认串行多回合、反复触发安全审查与重复读文件，启用 stack-agy-fastlane 后转为免审单命令并行、一次读足禁止重读与单次 Edits 批量合并">
   </picture>
 </p>
 <!-- stack-readme:hero:end -->
@@ -44,7 +44,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-readme/quick-start-dark.svg">
-    <img width="916" src="assets/stack-readme/quick-start.svg" alt="免审并发精准检索 → 一次读足批量编辑 → 最小闭环验证收口">
+    <img width="916" src="assets/stack-readme/quick-start.svg" alt="挂载插件 | 执行 ./install.sh 建立软链接 → 自动热加载 | 无需重启，下一回合即生效 → 正常发起任务 | 自动走免审并发与批量编辑">
   </picture>
 </p>
 
@@ -80,6 +80,15 @@ chmod +x install.sh
 也可以随时修改 `plugin/rules/AGENTS.md` 微调规则（软链接挂载，改完即生效），并运行预算校验确保常驻 Token 不膨胀。
 
 **你会得到** · 在 Antigravity 插件列表中启用 stack-agy-fastlane 后，规则自动热加载并在下一回合生效：只读查询走白名单单命令并行、大文件一次读足不重读、同文件多处改动合并为单次 Edits，且改完代码必跑一条最小验证收口。
+
+## 亮点
+
+- 纯规则零进程形态：不启 MCP Server、不挂 Hook，避免常驻 Tool Schema 额外消耗上下文 Token，零冷启动开销。
+- 严控常驻 Token 预算：核心规则 plugin/rules/AGENTS.md 压缩至 21 个非空行、818 字符（估算约 545 tokens），附带 scripts/check\_budget.py 自动守住体积红线。
+- 命令二分策略：免审只读命令拆成独立单命令同轮并行（不加 &amp;&amp;、;、\|、&gt;、$(...)）；必审的构建、测试、Lint 合并为单条 &amp;&amp; 链，把多次审查压成一次。
+- 防噪检索与防重读：优先使用自动忽略 .gitignore 的 git grep -n，大命中先 -l 拿文件清单；禁止重复读取本会话已读且未改动的区间。
+- 批量合并编辑：同一文件多处分散改动合并进单次 edit\_file 的 Edits 数组，多文件独立修改同轮并行，减少文件写审查次数。
+- 快而不糙防跑偏：内置先看后改、改完跑 1 条最小验证、结论先行但按需完整展开三条底线，避免为省回合牺牲准确性。
 
 ## 常用命令
 
