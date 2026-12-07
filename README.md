@@ -9,6 +9,7 @@
 
 <!-- stack-readme:metadata -->
 <p>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-eab308?style=flat-square" alt="许可证 · MIT"></a>
   <img src="https://img.shields.io/badge/Antigravity-3776ab?style=flat-square" alt="Antigravity">
   <img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.1.0-16a34a?style=flat-square" alt="版本 · 0.1.0">
 </p>
@@ -20,7 +21,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-readme/hero-dark.svg">
-    <img width="960" src="assets/stack-readme/hero.svg" alt="左右对比：默认串行多回合、反复触发安全审查与重复读文件，启用 stack-agy-fastlane 后转为免审单命令并行、一次读足禁止重读与单次 Edits 批量合并">
+    <img width="960" src="assets/stack-readme/hero.svg" alt="stack-agy-fastlane 执行时间轴泳道对比：上半泳道为默认串行多回合与反复安全审查排队，下半泳道为白名单免审并发检索、一次读足与批量 Edits 收口">
   </picture>
 </p>
 <!-- stack-readme:hero:end -->
@@ -100,3 +101,9 @@ python3 scripts/check_budget.py
 ## 使用指南
 
 [核心规则文件（AGENTS.md）](plugin/rules/AGENTS.md) · [插件清单（plugin.json）](plugin/plugin.json) · [规则预算校验脚本](scripts/check_budget.py) · [软链接安装脚本](install.sh)
+
+<a name="license"></a>
+
+## 许可证
+
+[MIT](LICENSE)
