@@ -1,0 +1,16 @@
+{
+  "name": "stack-agy-fastlane",
+  "displayName": "stack-agy-fastlane",
+  "version": "0.1.0",
+  "description": "极速检索与读写规则插件：以超低常驻 Token 成本引导 Agent 用最少回合、白名单免审并发与批量编辑完成任务，同时守住先读后改与最小验证底线。",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "hzaeonai"
+  },
+  "repository": "https://github.com/hzaeonai/stack-agy-fastlane",
+  "suggestedPrompts": [
+    "检查当前项目的代码结构并定位核心入口",
+    "批量重构指定模块并用最小测试集验证",
+    "用最少回合排查并修复当前报错"
+  ]
+}
